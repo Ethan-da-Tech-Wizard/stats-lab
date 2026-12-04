@@ -16,6 +16,5 @@
 | [docs/PROJECT_GUIDE.md](../../docs/PROJECT_GUIDE.md) | Maintainer orientation: purpose, important entry points, source layout, commands, and project-specific boundaries. |
 | [docs/file-guide/files-001.md](../../docs/file-guide/files-001.md) | One page of the tracked-file catalog; links each listed path to its role and source-derived details. |
 | [etl.js](../../etl.js) | Source module for etl; defines `runETL`. |
-| [ok.txt](../../ok.txt) | Reference notes for ok: ok. |
 | [raw_matches.json](../../raw_matches.json) | Structured raw matches data; top-level fields: `data`, `meta`, `error`. |
 | [stats.db](../../stats.db) | SQLite database snapshot for stats; 12,288 bytes. Consult the project guide and component notices for its purpose and distribution limits. |
